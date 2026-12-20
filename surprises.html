@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Surprises ❤️</title>
+  <link rel="stylesheet" href="surprises.css">
+</head>
+<body>
+
+  <div class="petal-layer" id="petalLayer"></div>
+
+  <header class="topbar">
+    <a href="menu.html" class="back-link">← Back to My Little World</a>
+    <p class="topbar-label">A little something i hope you like</p>
+  </header>
+
+  <button class="music-button" id="musicButton" type="button">
+    <span>♫</span>
+    <span id="musicLabel">Play music</span>
+  </button>
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="auto"></audio>
+
+  <main class="page-container">
+
+    <section class="intro">
+      <span class="eyebrow">04 · THE FINAL SURPRISE</span>
+      <h1>One Last Little Surprise <span>❤️</span></h1>
+      <p>
+        I saved a few more little things for you.
+        There's just one thing you need to do first...
+      </p>
+    </section>
+
+    <section class="gift-section" id="giftSection">
+      <button class="gift-button" id="openGift" type="button" aria-label="Open your gift">
+        <img src="assets/menu/gift.webp" alt="A special gift waiting to be opened">
+        <span class="gift-hint">Tap to open</span>
+      </button>
+    </section>
+
+    <section class="surprises-section hidden" id="surprisesSection">
+      <div class="section-heading">
+        <span class="eyebrow">MADE WITH LOVE</span>
+        <h2>Little Things</h2>
+        <p>Open each one. There's something waiting inside.</p>
+      </div>
+
+      <div class="surprise-grid">
+
+        <button class="surprise-card" type="button" data-surprise="0">
+          <span class="surprise-icon">💌</span>
+          <span class="surprise-title">A Birthday Wish</span>
+          <span class="surprise-status">Tap to reveal</span>
+        </button>
+
+        <button class="surprise-card" type="button" data-surprise="1">
+          <span class="surprise-icon">🌹</span>
+          <span class="surprise-title">A Little Message</span>
+          <span class="surprise-status">Tap to reveal</span>
+        </button>
+
+        <button class="surprise-card" type="button" data-surprise="2">
+          <span class="surprise-icon">🎁</span>
+          <span class="surprise-title">A Virtual Gift</span>
+          <span class="surprise-status">Tap to reveal</span>
+        </button>
+
+        <button class="surprise-card" type="button" data-surprise="3">
+          <span class="surprise-icon">❤️</span>
+          <span class="surprise-title">One Last Thing</span>
+          <span class="surprise-status">Tap to reveal</span>
+        </button>
+
+      </div>
+
+      <div class="reveal-panel hidden" id="revealPanel" aria-live="polite">
+        <span class="reveal-decoration" id="revealDecoration">❤️</span>
+        <p class="eyebrow" id="revealEyebrow">A LITTLE SURPRISE</p>
+        <h2 id="revealTitle">Something special</h2>
+        <p id="revealText">Your surprise will appear here.</p>
+        <button class="close-reveal" id="closeReveal" type="button">Close</button>
+      </div>
+
+      <div class="final-note hidden" id="finalNote">
+        <img src="assets/menu/rose-garden.jpg" alt="A beautiful rose garden">
+        <p class="eyebrow">THAT'S EVERYTHING</p>
+        <h2>But never the love 🫂❤️</h2>
+        <p>There will always be more little reasons to celebrate you.</p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>Made with love🫂❤️</p>
+    </footer>
+
+  </main>
+
+  <script src="surprises.js"></script>
+</body>
+</html>

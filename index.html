@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Something ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <button class="music-button" id="musicButton">
+        ♫ Music: Off
+    </button>
+
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- FIRST SCREEN: WELCOME -->
+
+    <main class="welcome-container" id="welcomeContainer">
+
+        <div class="rose-decoration">❀</div>
+
+        <p class="subtitle">A LITTLE SOMETHING FOR YOU</p>
+
+        <h1>Happiest of birthdays my baba</h1>
+
+        <div class="divider">
+            <span>✧</span>
+        </div>
+
+        <p class="message">
+            I hope this little surprise brings a smile to your face and fills your heart with joy. You deserve all the happiness in the world, today and always.
+        </p>
+
+        <button id="surpriseButton" class="surprise-button">
+            Discover your surprise
+            <span>♡</span>
+        </button>
+
+        <p class="date">December 26 · A special day</p>
+
+    </main>
+
+
+    <!-- SECOND SCREEN: THE REVEAL -->
+
+    <main class="reveal-container hidden" id="revealContainer">
+
+        <div class="reveal-rose">🌹</div>
+
+        <p class="subtitle">A MESSAGE FROM MY HEART</p>
+
+        <h1 id="revealHeading"></h1>
+
+        <div class="divider">✧</div>
+
+        <p class="reveal-message" id="revealMessage"></p>
+
+        <p class="reveal-footer" id="revealFooter"></p>
+
+        <!-- DAY 3: OUR STORY BUTTON -->
+
+        <a href="day3/story.html" class="surprise-button story-button">
+            Our Story
+            <span>♡</span>
+        </a>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b101c">
+  <title>Our Story ❤️</title>
+  <link rel="stylesheet" href="story.css">
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <div class="petal-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="back-link" href="../index.html">← Back</a>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span>
+      <span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A little collection of us</p>
+      <h1>Our <em>Story</em></h1>
+      <p class="intro-copy">
+        Not every moment needs a big explanation.
+        Some are worth keeping exactly as they are.
+      </p>
+      <div class="tiny-rose" aria-hidden="true">✿</div>
+      <a class="scroll-cue" href="#memories">Take a look <span>↓</span></a>
+    </section>
+
+    <section class="featured" aria-label="A favourite memory">
+      <div class="featured-photo">
+        <img src="assets/03-formal-together.jpg" alt="The two of us dressed up together">
+        <span class="photo-stamp">one of my favourites</span>
+      </div>
+      <div class="featured-note">
+        <p class="eyebrow">The little things</p>
+        <h2>My favourite place<br><em>is beside you.</em></h2>
+        <p>Through the fancy smancy looking days to the silly days and all the ordinary ones in between.</p>
+        <span class="signature">Mwah</span>
+      </div>
+    </section>
+
+    <section class="memories" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">Snapshots and smiles</p>
+        <h2>Little moments, <em>big feelings.</em></h2>
+        <p>Tap any photo to see it a little closer.</p>
+      </div>
+      <div class="photo-grid" id="photoGrid"></div>
+    </section>
+
+    <section class="closing">
+      <span class="closing-flower" aria-hidden="true">✿</span>
+      <p class="eyebrow">And there's still so much more</p>
+      <h2>To be continued,<br><em>My Midgetjie.</em></h2>
+      <p>One day, one memory, one laugh at a time.</p>
+      <a class="menu-button" href="../menu.html">
+  Enter My Little World ♡
+</a>
+      <a class="back-to-top" href="#">Back to the beginning ↑</a>
+    </section>
+  </main>
+
+  <footer>Made with love <span>♥</span></footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+    <button class="lightbox-arrow previous" id="previousPhoto" type="button" aria-label="Previous photo">‹</button>
+    <figure>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow next" id="nextPhoto" type="button" aria-label="Next photo">›</button>
+  </dialog>
+
+  <audio id="backgroundMusic" src="../assets/music.mp3" loop preload="none"></audio>
+</body>
+</html>

@@ -1,0 +1,377 @@
+
+:root {
+  --wine: #4b101c;
+  --red: #8e2638;
+  --cream: #f8f0e7;
+  --soft-cream: #fffaf5;
+  --gold: #c49a65;
+  --text: #493139;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cream);
+  color: var(--text);
+  font-family: "DM Sans", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+}
+
+.topbar {
+  width: min(1100px, 90%);
+  margin: auto;
+  padding: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.back-link {
+  color: var(--wine);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  color: var(--red);
+}
+
+.topbar-label {
+  color: #9b7777;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.music-button {
+  position: fixed;
+  z-index: 20;
+  right: 22px;
+  bottom: 22px;
+  border: 1px solid #d8bda8;
+  border-radius: 30px;
+  padding: 11px 17px;
+  background: var(--soft-cream);
+  color: var(--wine);
+  cursor: pointer;
+  box-shadow: 0 5px 20px #4b101c18;
+}
+
+.page-container {
+  width: min(900px, 90%);
+  margin: auto;
+  padding: 45px 0 80px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 35px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.intro h1,
+.section-heading h2,
+.reveal-panel h2,
+.final-note h2 {
+  color: var(--wine);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+
+.intro h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  margin: 15px 0;
+}
+
+.intro h1 span {
+  color: var(--red);
+}
+
+.intro p,
+.section-heading p {
+  color: #876d70;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.gift-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.gift-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.3s ease;
+}
+
+.gift-button:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.gift-button img {
+  width: min(280px, 65vw);
+  height: 230px;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 15px #4b101c20);
+}
+
+.gift-hint {
+  color: var(--red);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.surprises-section {
+  animation: fadeUp 0.8s ease both;
+  margin-top: 35px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 12px 0 5px;
+}
+
+.surprise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.surprise-card {
+  min-height: 175px;
+  padding: 25px 15px;
+  border: 1px solid #ead9cb;
+  border-radius: 18px;
+  background: var(--soft-cream);
+  color: var(--wine);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.surprise-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px #4b101c12;
+}
+
+.surprise-icon {
+  font-size: 2rem;
+}
+
+.surprise-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.surprise-status {
+  font-size: 0.75rem;
+  color: #a58b85;
+}
+
+.surprise-card.revealed {
+  background: #f1e4d9;
+  border-color: var(--gold);
+}
+
+.surprise-card.revealed .surprise-status {
+  color: var(--red);
+}
+
+.reveal-panel {
+  max-width: 620px;
+  margin: 35px auto 0;
+  padding: 38px 28px;
+  border-radius: 20px;
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  box-shadow: 0 15px 35px #4b101c20;
+  animation: fadeUp 0.4s ease both;
+}
+
+.reveal-decoration {
+  display: block;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.reveal-panel .eyebrow {
+  color: #d9b88d;
+}
+
+.reveal-panel h2 {
+  color: var(--cream);
+  font-size: 2.2rem;
+  margin: 12px 0;
+}
+
+.reveal-panel p:not(.eyebrow) {
+  max-width: 450px;
+  margin: auto;
+  line-height: 1.9;
+  color: #f2dfe0;
+}
+
+.close-reveal {
+  margin-top: 25px;
+  padding: 10px 24px;
+  border: 1px solid #d9b88d;
+  border-radius: 30px;
+  background: transparent;
+  color: var(--cream);
+  cursor: pointer;
+}
+
+.close-reveal:hover {
+  background: #ffffff18;
+}
+
+.final-note {
+  max-width: 620px;
+  margin: 45px auto 0;
+  text-align: center;
+  animation: fadeUp 0.7s ease both;
+}
+
+.final-note img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.final-note h2 {
+  font-size: 2.4rem;
+  margin: 12px 0;
+}
+
+.final-note p:last-child {
+  color: #876d70;
+  line-height: 1.8;
+}
+
+.page-footer {
+  margin-top: 75px;
+  text-align: center;
+  color: #a58b85;
+  font-size: 0.8rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.petal-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.petal {
+  position: absolute;
+  top: -30px;
+  color: #b85b6d;
+  opacity: 0.5;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .topbar-label {
+    text-align: right;
+    max-width: 120px;
+  }
+
+  .page-container {
+    padding-top: 30px;
+  }
+
+  .gift-section {
+    min-height: 250px;
+  }
+
+  .gift-button img {
+    height: 190px;
+  }
+
+  .surprise-grid {
+    gap: 12px;
+  }
+
+  .surprise-card {
+    min-height: 155px;
+    padding: 18px 10px;
+  }
+
+  .surprise-title {
+    font-size: 1.2rem;
+  }
+
+  .reveal-panel {
+    padding: 30px 20px;
+  }
+
+  .music-button {
+    right: 14px;
+    bottom: 14px;
+  }
+}
